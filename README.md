@@ -13,15 +13,6 @@
 
 ---
 
-## 📸 Overview
-
-<p align="center">
-  <img src="./screenshots/screenshot.jpg" height="420" alt="Home Screen"/>
-  <img src="./screenshots/screenshot1.jpg" height="420" alt="Portfolio"/>
-  <img src="./screenshots/screenshot2.jpg" height="420" alt="Analytics"/>
-  <img src="./screenshots/screenshot3.jpg" height="420" alt="Settings"/>
-</p>
-
 ### 🌱 About the Project
 
 **INVESTOR** is a privacy-first investment tracking Android application designed to help users track, analyze, and visualize their wealth without relying on third-party data sharing or cloud lock-in.
